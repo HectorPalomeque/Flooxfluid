@@ -2,7 +2,7 @@
 
 A macOS Drift-inspired **screensaver for Windows**. Flooxfluid combines the fluid renderer from the [Flux web app](https://flux.sandydoo.me/) with native Windows settings, a Now Playing widget, and colors that can follow your album art.
 
-**[Download Flooxfluid 1.0.0 for Windows x64](https://github.com/HectorPalomeque/Flooxfluid/releases/tag/v1.0.0)**
+**[Download Flooxfluid Setup for Windows x64](https://github.com/HectorPalomeque/Flooxfluid/releases/download/v1.0.0/Flooxfluid-Setup.exe)** · [All release files](https://github.com/HectorPalomeque/Flooxfluid/releases/tag/v1.0.0)
 
 ![Flooxfluid running full-frame in the Plasma palette](screenshots/plasma-running.jpg)
 
@@ -40,6 +40,15 @@ The optional **Now Playing** widget shows artwork, title, artist, album, and pla
 | ![Transitions Palette tab showing the color count, interval and palette order](screenshots/transitions-settings.png) | ![Advanced fluid tab containing the line, flow and noise settings](screenshots/advanced-fluid.png) |
 
 ## Install on Windows
+
+1. Download and run [Flooxfluid-Setup.exe](https://github.com/HectorPalomeque/Flooxfluid/releases/download/v1.0.0/Flooxfluid-Setup.exe) (Windows x64).
+2. Leave **Use Flooxfluid as my Windows screen saver** checked if you want to activate it now. If you already have a Windows screen saver wait time, Setup keeps it.
+
+Setup includes .NET 8. It uses the existing WebView2 Runtime, or downloads and installs it automatically if missing. Only that first-time WebView2 download requires internet access. After installation, open **Flooxfluid → Settings** or **Flooxfluid → Preview** from the Start menu.
+
+[Installer SHA-256](https://github.com/HectorPalomeque/Flooxfluid/releases/download/v1.0.0/Flooxfluid-Setup.exe.sha256)
+
+### Portable ZIP
 
 1. Download `Flooxfluid-1.0.0-win-x64.zip` from [Releases](https://github.com/HectorPalomeque/Flooxfluid/releases/tag/v1.0.0). Install the [.NET 8 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) and [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) if you do not already have them.
 2. Extract the **whole ZIP** into a permanent folder. `Flooxfluid.scr` needs its neighboring files.
