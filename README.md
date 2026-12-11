@@ -18,6 +18,8 @@ The optional **Now Playing** widget shows artwork, title, artist, album, and pla
 
 *Actual Flooxfluid renders. Track details and cover images in these screenshots are fictional demo data.*
 
+![Animated demonstration of the Now Playing cover changing and the fluid palette following it](screenshots/dynamic-album-art.gif)
+
 ## Palettes and display options
 
 - **Fixed palettes:** Original, Plasma, Poolside, Gumdrop, Silver, and Freedom.
