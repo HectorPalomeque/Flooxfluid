@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+release/
+*.user
+*.suo
+*.zip
+*.sha256
+Data/
+*.log
+portable.data
